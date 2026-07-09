@@ -4,120 +4,273 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SpeakUp VR</title>
-
     <link rel="icon" href="favicon.ico">
     <link rel="stylesheet" href="assets/styles/styles.css">
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
-
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <script src="https://kit.fontawesome.com/4b9ba14b0f.js" crossorigin="anonymous"></script>
     <script src="assets/scripts/main.js" defer></script>
 </head>
-
 <body>
 <header class="header">
     <nav class="navbar">
-        <a href="#" class="logo">SpeakUp VR</a>
+        <a href="#inicio" class="logo">
+            <span class="logo-icon"><i class="fa-solid fa-microphone-lines"></i></span>
+            SpeakUp VR
+        </a>
 
         <ul class="nav-menu" id="navMenu">
             <li><a href="#problema">Problema</a></li>
             <li><a href="#solucion">Solución</a></li>
-            <li><a href="#caracteristicas">Características</a></li>
+            <li><a href="#demo-app">Demo App</a></li>
             <li><a href="#segmentos">Segmentos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
         </ul>
 
-        <button class="menu-btn" id="menuBtn">☰</button>
+        <div class="nav-actions">
+            <button class="notification-btn" id="notificationBtn" aria-label="Ver notificaciones">
+                <i class="fa-regular fa-bell"></i>
+                <span class="notification-badge" id="notificationBadge">3</span>
+            </button>
+            <button class="login-btn" id="openLoginBtn">Ingresar</button>
+            <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">☰</button>
+        </div>
+
+        <div class="notifications-panel" id="notificationsPanel">
+            <h4>Notificaciones</h4>
+            <p><strong>Nueva práctica:</strong> Tienes una sesión rápida pendiente.</p>
+            <p><strong>Feedback:</strong> Revisa tu reporte de ritmo y muletillas.</p>
+            <p><strong>Logro:</strong> Completaste 3 prácticas seguidas.</p>
+        </div>
     </nav>
 </header>
 
 <main>
-    <section class="hero">
+    <section id="inicio" class="hero">
         <div class="hero-content">
             <p class="tag">Entrena tu comunicación oral</p>
             <h1>Practica tus exposiciones con confianza usando SpeakUp VR</h1>
             <p>
-                Una solución digital para estudiantes universitarios que desean mejorar su seguridad,
-                claridad y desempeño al hablar en público.
+                Aplicación móvil para estudiantes universitarios que desean mejorar su seguridad,
+                claridad y desempeño al hablar en público mediante simulaciones guiadas.
             </p>
-            <a href="#caracteristicas" class="btn-primary">Conoce la solución</a>
+            <div class="hero-actions">
+                <a href="#demo-app" class="btn-primary">Probar demo</a>
+                <a href="#solucion" class="btn-secondary">Conocer solución</a>
+            </div>
         </div>
 
-        <div class="hero-card">
-            <h3>Simulación guiada</h3>
-            <p>Practica, recibe retroalimentación y mejora antes de tu exposición real.</p>
+        <div class="phone-preview" aria-label="Vista previa de aplicación móvil">
+            <div class="phone-status">9:41 <span>● ● ●</span></div>
+            <div class="app-logo"><i class="fa-solid fa-microphone"></i></div>
+            <h3>SpeakUp VR</h3>
+            <p>Practica · Mejora · Confía</p>
+            <div class="phone-card">
+                <span>Práctica rápida de hoy</span>
+                <strong>Exposición en aula</strong>
+                <small>Ritmo 78% · Claridad 85%</small>
+            </div>
+            <button class="phone-btn">Comenzar</button>
         </div>
     </section>
 
     <section id="problema" class="section">
-        <h2>Problema</h2>
-        <p>
-            Muchos estudiantes universitarios sienten ansiedad, inseguridad o falta de preparación
-            al momento de exponer en público. Esto afecta su confianza, su comunicación oral y su
-            rendimiento académico.
-        </p>
+        <div class="section-heading">
+            <p class="tag">Problemática</p>
+            <h2>Muchos estudiantes conocen el tema, pero no logran comunicarlo con seguridad</h2>
+        </div>
+        <div class="problem-grid">
+            <article class="info-card"><i class="fa-solid fa-face-anxious"></i><h3>Ansiedad</h3><p>Nervios, bloqueo mental y miedo a equivocarse durante una exposición.</p></article>
+            <article class="info-card"><i class="fa-solid fa-list-check"></i><h3>Falta de estructura</h3><p>Preparación improvisada, ideas desordenadas y poca práctica previa.</p></article>
+            <article class="info-card"><i class="fa-solid fa-comments"></i><h3>Poco feedback</h3><p>El estudiante no sabe qué mejorar: ritmo, claridad, muletillas o postura.</p></article>
+        </div>
     </section>
 
     <section id="solucion" class="section section-alt">
-        <h2>Nuestra solución</h2>
-        <p>
-            SpeakUp VR permite practicar exposiciones académicas mediante simulaciones guiadas,
-            herramientas de apoyo y retroalimentación sobre el desempeño del estudiante.
-        </p>
+        <div class="section-heading">
+            <p class="tag">Solución</p>
+            <h2>Una experiencia guiada para practicar antes de exponer</h2>
+            <p>
+                SpeakUp VR integra preparación, simulación, retroalimentación y seguimiento del progreso
+                en una sola experiencia móvil simple y accesible.
+            </p>
+        </div>
+        <div class="cards">
+            <article class="card"><i class="fa-solid fa-vr-cardboard"></i><h3>Simulaciones guiadas</h3><p>Escenarios académicos como aula, sustentación o presentación grupal.</p></article>
+            <article class="card"><i class="fa-solid fa-note-sticky"></i><h3>Tarjetas de apoyo</h3><p>Textos guía y puntos clave para no perder el hilo durante la práctica.</p></article>
+            <article class="card"><i class="fa-solid fa-chart-line"></i><h3>Resultados</h3><p>Feedback sobre ritmo, claridad, muletillas y progreso del estudiante.</p></article>
+        </div>
     </section>
 
-    <section id="caracteristicas" class="section">
-        <h2>Características principales</h2>
+    <section id="demo-app" class="section">
+        <div class="section-heading">
+            <p class="tag">Demo interactiva</p>
+            <h2>Prototipo web funcional para mostrar navegación tipo app</h2>
+            <p>Esta sección simula creación de perfil, panel principal, notificaciones, práctica y resultados.</p>
+        </div>
 
-        <div class="cards">
-            <article class="card">
-                <i class="fa-solid fa-vr-cardboard"></i>
-                <h3>Simulaciones</h3>
-                <p>Práctica en escenarios guiados para preparar exposiciones académicas.</p>
-            </article>
+        <div class="app-shell">
+            <aside class="app-sidebar">
+                <div class="avatar" id="sidebarAvatar">JP</div>
+                <h3 id="sidebarName">Jeanpiere</h3>
+                <p id="sidebarCareer">Ing. Sistemas de Información</p>
+                <button class="tab-btn active" data-tab="dashboard"><i class="fa-solid fa-house"></i> Inicio</button>
+                <button class="tab-btn" data-tab="create-profile"><i class="fa-solid fa-user-plus"></i> Crear perfil</button>
+                <button class="tab-btn" data-tab="profile"><i class="fa-solid fa-user"></i> Mi perfil</button>
+                <button class="tab-btn" data-tab="practice"><i class="fa-solid fa-microphone"></i> Practicar</button>
+                <button class="tab-btn" data-tab="results"><i class="fa-solid fa-chart-simple"></i> Resultados</button>
+                <button class="tab-btn" data-tab="notifications"><i class="fa-regular fa-bell"></i> Notificaciones</button>
+            </aside>
 
-            <article class="card">
-                <i class="fa-solid fa-chart-line"></i>
-                <h3>Retroalimentación</h3>
-                <p>Recibe observaciones sobre ritmo, claridad y uso de muletillas.</p>
-            </article>
+            <section class="app-content">
+                <div class="app-topbar">
+                    <div>
+                        <p class="muted">Panel del estudiante</p>
+                        <h3 id="screenTitle">Inicio</h3>
+                    </div>
+                    <button class="mini-btn" id="startPracticeTop">Nueva práctica</button>
+                </div>
 
-            <article class="card">
-                <i class="fa-solid fa-note-sticky"></i>
-                <h3>Tarjetas de apoyo</h3>
-                <p>Organiza tus ideas con tarjetas de estudio y textos guía.</p>
-            </article>
+                <div class="tab-panel active" id="dashboard">
+                    <div class="metric-grid">
+                        <article class="metric"><span>Confianza</span><strong>82%</strong><small>+12% esta semana</small></article>
+                        <article class="metric"><span>Claridad</span><strong>86%</strong><small>Buen desempeño</small></article>
+                        <article class="metric"><span>Muletillas</span><strong>5</strong><small>Meta: menos de 3</small></article>
+                    </div>
+                    <div class="dashboard-grid">
+                        <article class="panel-card">
+                            <h4>Práctica recomendada</h4>
+                            <p>Exposición de 3 minutos con escenario de aula y tarjetas visibles.</p>
+                            <button class="btn-primary small" data-go="practice">Empezar ahora</button>
+                        </article>
+                        <article class="panel-card">
+                            <h4>Última sesión</h4>
+                            <ul class="clean-list">
+                                <li>Ritmo adecuado: 78%</li>
+                                <li>Claridad de voz: 85%</li>
+                                <li>Muletillas detectadas: 5</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="tab-panel" id="create-profile">
+                    <form class="profile-form" id="profileForm">
+                        <label>Nombre completo<input type="text" id="profileName" placeholder="Ej. Jose Jeanpiere Hilasaca"></label>
+                        <label>Carrera<input type="text" id="profileCareer" placeholder="Ej. Ingeniería de Sistemas de Información"></label>
+                        <label>Ciclo<input type="text" id="profileCycle" placeholder="Ej. 5to ciclo"></label>
+                        <label>Nivel de confianza
+                            <select id="profileLevel">
+                                <option>Muy nervioso/a</option>
+                                <option>Algo nervioso/a</option>
+                                <option>Normal</option>
+                                <option>Con confianza</option>
+                            </select>
+                        </label>
+                        <button type="submit" class="btn-primary">Guardar perfil</button>
+                    </form>
+                    <p class="success-message" id="profileMessage">Perfil guardado correctamente.</p>
+                </div>
+
+                <div class="tab-panel" id="profile">
+                    <div class="profile-view">
+                        <div class="avatar big" id="profileAvatar">JP</div>
+                        <div>
+                            <h3 id="viewName">Jose Jeanpiere Hilasaca</h3>
+                            <p id="viewCareer">Ingeniería de Sistemas de Información</p>
+                            <p id="viewCycle">5to ciclo</p>
+                            <span class="status-pill" id="viewLevel">Algo nervioso/a</span>
+                        </div>
+                    </div>
+                    <div class="achievement-grid">
+                        <span>🏅 Primer ensayo</span>
+                        <span>🔥 3 días de racha</span>
+                        <span>🎯 Ritmo estable</span>
+                    </div>
+                </div>
+
+                <div class="tab-panel" id="practice">
+                    <div class="practice-layout">
+                        <div>
+                            <h4>Configurar práctica</h4>
+                            <label>Escenario
+                                <select id="scenarioSelect">
+                                    <option>Aula universitaria</option>
+                                    <option>Sustentación final</option>
+                                    <option>Presentación grupal</option>
+                                    <option>Sala vacía sin presión</option>
+                                </select>
+                            </label>
+                            <label>Duración
+                                <select id="timeSelect">
+                                    <option>1 minuto</option>
+                                    <option>3 minutos</option>
+                                    <option>5 minutos</option>
+                                </select>
+                            </label>
+                            <label>Tarjeta de apoyo<textarea id="practiceNotes" placeholder="Escribe tus ideas principales..."></textarea></label>
+                            <button class="btn-primary" id="simulatePracticeBtn">Iniciar simulación</button>
+                        </div>
+                        <div class="simulation-card" id="simulationCard">
+                            <i class="fa-solid fa-vr-cardboard"></i>
+                            <h4>Escenario listo</h4>
+                            <p>Selecciona un escenario e inicia tu práctica.</p>
+                            <div class="timer" id="timerText">00:00</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-panel" id="results">
+                    <div class="results-header">
+                        <h4>Reporte de desempeño</h4>
+                        <span class="status-pill">Última práctica</span>
+                    </div>
+                    <div class="bar-row"><span>Claridad</span><div><b style="width:86%"></b></div><strong>86%</strong></div>
+                    <div class="bar-row"><span>Ritmo</span><div><b style="width:78%"></b></div><strong>78%</strong></div>
+                    <div class="bar-row"><span>Confianza</span><div><b style="width:82%"></b></div><strong>82%</strong></div>
+                    <article class="panel-card mt"><h4>Feedback positivo</h4><p>Tu exposición mantuvo una estructura clara. Para mejorar, reduce muletillas y realiza pausas más naturales.</p></article>
+                </div>
+
+                <div class="tab-panel" id="notifications">
+                    <div class="notification-list">
+                        <article><span>🔔</span><div><h4>Recordatorio</h4><p>Practica 2 minutos hoy para mantener tu racha.</p></div></article>
+                        <article><span>📊</span><div><h4>Nuevo reporte</h4><p>Tu claridad mejoró 8% en la última sesión.</p></div></article>
+                        <article><span>🏆</span><div><h4>Logro desbloqueado</h4><p>Completaste tu primera práctica guiada.</p></div></article>
+                    </div>
+                </div>
+            </section>
         </div>
     </section>
 
     <section id="segmentos" class="section section-alt">
-        <h2>Segmentos objetivo</h2>
-
+        <div class="section-heading">
+            <p class="tag">Usuarios</p>
+            <h2>Segmentos objetivo</h2>
+        </div>
         <div class="cards two-columns">
-            <article class="card">
-                <h3>Estudiantes que exponen</h3>
-                <p>
-                    Universitarios que realizan presentaciones académicas y desean mejorar su claridad,
-                    organización y seguridad al comunicar sus ideas.
-                </p>
-            </article>
-
-            <article class="card">
-                <h3>Estudiantes con inseguridad</h3>
-                <p>
-                    Universitarios que sienten nervios, ansiedad o temor al hablar en público y necesitan
-                    practicar en un entorno seguro.
-                </p>
-            </article>
+            <article class="card"><h3>Estudiantes que realizan exposiciones</h3><p>Buscan mejorar organización, claridad y desempeño académico al exponer.</p></article>
+            <article class="card"><h3>Estudiantes con inseguridad</h3><p>Necesitan practicar en un entorno seguro, privado y sin presión social.</p></article>
         </div>
     </section>
 
-    <section class="cta">
+    <section id="contacto" class="cta">
         <h2>Mejora tu confianza antes de tu próxima exposición</h2>
-        <button id="ctaButton" class="btn-primary">Empezar práctica</button>
+        <p>SpeakUp VR convierte la práctica en un proceso guiado, seguro y medible.</p>
+        <button id="ctaButton" class="btn-primary">Solicitar acceso</button>
     </section>
 </main>
+
+<div class="modal" id="loginModal">
+    <div class="modal-card">
+        <button class="close-btn" id="closeLoginBtn">×</button>
+        <h3>Ingresar a SpeakUp VR</h3>
+        <input type="email" placeholder="Correo UPC">
+        <input type="password" placeholder="Contraseña">
+        <button class="btn-primary full" id="fakeLoginBtn">Ingresar</button>
+        <small>Demo académica: no requiere conexión a base de datos.</small>
+    </div>
+</div>
 
 <footer class="footer">
     <p>© 2026 SpeakUp VR. Proyecto académico UPC.</p>

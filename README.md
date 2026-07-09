@@ -1,55 +1,43 @@
-# SpeakUp VR - Landing Page
+# SpeakUp VR - Landing Page + Demo App
 
-## Información del proyecto
+Landing Page académica del proyecto SpeakUp VR, desarrollada para el curso IHC y Tecnologías Móviles.
 
-SpeakUp VR es una solución digital orientada a estudiantes universitarios que desean mejorar sus habilidades de comunicación oral y exposición en público. La propuesta permite practicar exposiciones académicas mediante simulaciones guiadas, herramientas de apoyo y retroalimentación sobre el desempeño del usuario.
+## Descripción
 
-Este repositorio contiene el avance de implementación de la Landing Page del proyecto, desarrollado como parte del curso IHC y Tecnologías Móviles.
+SpeakUp VR es una solución digital orientada a estudiantes universitarios que desean mejorar sus habilidades de comunicación oral mediante simulaciones guiadas, herramientas de apoyo y retroalimentación sobre su desempeño.
 
-## Autores
+Esta versión incluye una sección demo tipo aplicación web con:
 
-- Josthin Benjamin Obed Vargas Penadillo - U20241A763
-- Farid Favio Abad Janampa - U20241D439
-- Jose Jeanpiere Hilasaca Sanchez - U20231E055
-- Carlos Daniel Vásquez Huanchi - U201817482
-- Miguel Sebastián Chaca Gonzales - U20241B655
+- Panel de inicio.
+- Creación de perfil con almacenamiento local.
+- Visualización de perfil.
+- Campanita de notificaciones.
+- Configuración de práctica.
+- Simulación breve de práctica.
+- Resultados y métricas de desempeño.
 
-## Segmentos objetivo
-
-### Segmento objetivo 1
-
-Estudiantes universitarios que realizan exposiciones académicas y desean mejorar su organización, claridad y seguridad al comunicar sus ideas.
-
-### Segmento objetivo 2
-
-Estudiantes universitarios con inseguridad al hablar en público, ansiedad escénica o dificultades para expresarse frente a otras personas.
-
-## Principales características
-
-- Práctica de exposiciones mediante simulaciones guiadas.
-- Retroalimentación sobre ritmo, claridad y uso de muletillas.
-- Herramientas de apoyo como tarjetas de estudio y textos guía.
-- Sugerencias para mejorar el discurso y ampliar el vocabulario.
-- Experiencia simple, accesible y enfocada en el progreso del estudiante.
-
-## Tecnologías utilizadas
+## Tecnologías
 
 - HTML5
 - CSS3
 - JavaScript
-- Google Fonts
-- Font Awesome
+- GitHub Pages
 
-## Estructura del proyecto
+## Estructura
 
-```txt
-public/
-├── index.html
-├── favicon.ico
-└── assets/
-    ├── styles/
-    │   └── styles.css
-    ├── images/
-    │   └── .gitkeep
-    └── scripts/
-        └── main.js
+```text
+.github/workflows/pages.yml
+public/index.html
+public/assets/styles/styles.css
+public/assets/scripts/main.js
+public/favicon.ico
+README.md
+```
+
+## Integrantes
+
+- Jose Jeanpiere Hilasaca Sanchez - U20231E055
+- Farid Favio Abad Janampa - U20241D439
+- Josthin Benjamin Obed Vargas Penadillo - U20241A763
+- Miguel Sebastián Chaca Gonzales - U20241B655
+- Carrion Obregon, Bryan Alejandro - U20241F745
